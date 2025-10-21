@@ -1,0 +1,28 @@
+﻿<Window x:Class="Pract_5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pract_5"
+        mc:Ignorable="d"
+                Title="Pair Demo" Height="350" Width="400">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Введите первую пару:" FontWeight="Bold"/>
+            <StackPanel Orientation="Horizontal">
+                <TextBox x:Name="First1Box" Width="80" Margin="0,0,10,0"/>
+                <TextBox x:Name="Second1Box" Width="80"/>
+            </StackPanel>
+
+            <TextBlock Text="Введите вторую пару:" FontWeight="Bold" Margin="0,10,0,0"/>
+            <StackPanel Orientation="Horizontal">
+                <TextBox x:Name="First2Box" Width="80" Margin="0,0,10,0"/>
+                <TextBox x:Name="Second2Box" Width="80"/>
+            </StackPanel>
+
+            <Button Content="Сравнить пары" Click="btnComparePairs_Click" Margin="0,10,0,10"/>
+            <Button Content="О программе" Click="btnAbout_Click" Margin="0,0,0,10"/>
+            <Button Content="Выход" Click="btnExit_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
